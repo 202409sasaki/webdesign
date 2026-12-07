@@ -62,7 +62,8 @@ main{
     wigth:960px;
     padding-top:20px;
     padding-left:20px;
-    padding-bottom:antiquewhite;
+    padding-bottom:20px;
+    background-color:antiquewhite;
     overflow:hidden;
 }
 h2{
@@ -79,10 +80,51 @@ h3{
     width:220px;
     height:70px;
     margin-top:20px;
+    margin-bottom:20px;
     font-size:20px;
     line-height:70px;
     text-align:center;
     color:darkred;
     background-image:url(images/frame.png)
+    float:left;
+}
+.margin_p{
+    margin-top:45px;
+    margin-left:20px;
+    color:brown;
+    float:left;
+}
+#picup_img{
+    clear:both;
+    margin-right:20px;
+    float:left;
+}
+#picup_p{
+    width:440px;
+    height:280px;
+    padding:10px;
+    margin-right:20px;
+    border-radius:10px;
+    background-color:burlywood;
+    float:left;
+}
+h4{
+    width:200px;
+    height:60px;
+    margin-bottom:10px;
+    font-size:20px;
+    line-height:60px;
+    color:darkred;
+    text-align:center;
+    border-radius:10px;
+    background-image:url(images/goldpamel.png);
+}
+#classic{clear:both;}
+.sweets{
+    width:280px;
+    padding:10px;
+    margin-right:20px;
+    border-radius:10px;
+    background-color:burlywood;
     float:left;
 }
