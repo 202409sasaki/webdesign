@@ -138,7 +138,7 @@ footer{
     text-align:right;
     background-color:bisque;
 }
-/* 問い合わせテーブル css*/
+/* 問い合わせテーブル */
 table{
    clear:both;
    margin-top:20px;
@@ -151,7 +151,7 @@ th,td{
 }
 th{
    width:200px;
-   background-color:firebrick;
+   background-coor:firebrick;
    color:white;
 }
 td{width:600px;}
