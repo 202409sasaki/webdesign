@@ -7,7 +7,7 @@ body{
   background-repeat:repeat-y;
 }
 /* リセット css */
-h1,h2,h3,h4,p,ul,li{
+h1,h2,h3,h4,h5,p,ul,li{
   margin:0;
   padding:0;
 }
@@ -91,7 +91,7 @@ h3{
     background-image:url(images/silver-h2.png);
     float:left;
 }
-h4{
+h5{
     font-size:24px;
     width:400px;
     height:60px;
